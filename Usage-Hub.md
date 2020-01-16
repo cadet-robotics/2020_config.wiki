@@ -4,9 +4,9 @@
 ## Method Documentation
 ### Config
 The user-visible class
-* [Constructors](placeholder)
+* [[Constructors|Config-Constructors]]
 * File IO
-    * [readFile](placeholder)
+    * [[readFile|Read-Files]]
     * [writeFile](placeholder)
     * [getFileLocation](placeholder)
     * [setFileLocation](placeholder)
