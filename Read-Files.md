@@ -6,7 +6,7 @@ Reads the previously specified file (in the constructor or with `setFileLocation
 Throws an `IOException` if the file isn't found or one occurs while loading
 
 `readFile(String fileLocation)`  
-Reads the specified file, loading config information.  
+Reads the specified file, loading config information. The file location as specified by the constructor or `setFileLocation` remains unchanged.  
 Throws an `IOException` if the file isn't found or one occurs while loading
 
 ### Examples
