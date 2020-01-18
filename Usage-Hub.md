@@ -7,18 +7,18 @@ The user-visible class
 * [[Constructors|Config-Constructors]]
 * File IO
     * [[readFile|Read-Files]]
-    * [writeFile](placeholder)
-    * [getFileLocation](placeholder)
-    * [setFileLocation](placeholder)
+    * [[writeFile|Write-Files]]
+    * [[getFileLocation|Get-File-Location]]
+    * [[setFileLocation|Set-File-Location]]
 * Entry Manipulation
-    * [setEntry](placeholder)
-    * [getValue](placeholder)
-    * [getIntValue](placeholder)
-    * [getDescription](placeholder)
+    * [[setEntry|Set-Entry]]
+    * [[getValue|Get-Value]]
+    * [[getIntValue|Get-Integer-Value]]
+    * [[getDescription|Get-Description]]
 * Category Manipulation
-    * [getEntryNames](placeholder)
-    * [getCategories](placeholder)
-    * [separateCategory](placeholder)
+    * [[getEntryNames|Get-Entry-Names]]
+    * [[getCategories|Get-Categories]]
+    * [[separateCategory|Separate-Category]]
 
 ### ConfigEntry
 Internal and used by the Config class, not available to users
