@@ -17,6 +17,7 @@ The user-visible class
     * [[getDescription|Get-Description]]
 * Category Manipulation
     * [[getEntryNames|Get-Entry-Names]]
+    * [[getFullEntryNames|Get-Full-Entry-Names]]
     * [[getCategories|Get-Categories]]
     * [[separateCategory|Separate-Category]]
 
