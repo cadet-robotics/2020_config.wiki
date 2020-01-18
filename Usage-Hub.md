@@ -12,6 +12,9 @@ The user-visible class
     * [[setFileLocation|Set-File-Location]]
 * Entry Manipulation
     * [[setEntry|Set-Entry]]
+    * [[clearEntry|Clear-Entry]]
+    * [[clearEntries|Clear-Entries]]
+    * [[clearAllEntries|Clear-All-Entries]]
     * [[getValue|Get-Value]]
     * [[getIntValue|Get-Integer-Value]]
     * [[getDescription|Get-Description]]
